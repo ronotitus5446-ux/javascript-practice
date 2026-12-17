@@ -1,0 +1,2 @@
+# javascript-practice
+web logic
